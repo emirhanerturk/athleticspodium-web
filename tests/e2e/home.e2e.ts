@@ -24,6 +24,14 @@ test('renders the front page on the server', async ({ page }) => {
 	expect(types).toEqual(expect.arrayContaining(['WebSite', 'Organization']));
 });
 
+test('leads from the sponsor banner to the sponsorship page', async ({ page }) => {
+	await page.goto('/');
+	await page.getByRole('link', { name: 'We’re looking for a sponsor' }).click();
+
+	await expect(page).toHaveURL('/sponsorship');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/We’re looking for a\s+sponsor/);
+});
+
 test('links the guide cards to their articles', async ({ page }) => {
 	await page.goto('/');
 	const guides = page.getByRole('region', { name: 'Guides' }).getByRole('link');

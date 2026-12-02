@@ -122,6 +122,7 @@ What the sample shows:
 | About                    | `/about`                                                 | `V2-About`                                | yes       |
 | Missing information      | `/missing-information?tab=&q=`                           | `V2-Missing`                              | yes       |
 | How to read the database | `/how-to-read-the-database`                              | `V2-Notes`                                | yes       |
+| Sponsorship              | `/sponsorship`                                           | v2 components (About hero style)          | yes       |
 
 Shared parts:
 
@@ -426,6 +427,7 @@ For each page: what it shows, where the data comes from, and the backend prerequ
 | Lead story                                               | `/featured-articles`                                 | —                      |
 | Latest 5                                                 | `/articles`                                          | —                      |
 | Context tag on stories                                   | related meeting or championship name                 | B10; no tag without it |
+| Sponsor banner                                           | static, links to `/sponsorship`                      | —                      |
 | Results desk (4)                                         | `last-meetings` summary                              | B15                    |
 | Next six months timeline                                 | `upcoming-meetings?days=183`                         | B6                     |
 | Guides                                                   | `lib/domain/guides.ts`                               | —                      |
@@ -704,6 +706,9 @@ Notes:
   - Tabs (with gap counts), the filter (`q`) and the prefilled message (`gap`) are read from the URL by the page, so switching them loads nothing. The filter is a GET form, so it works without JavaScript.
   - "I know this" opens the contact form at `#send` with the gap as the start of the message; the subject is fixed to "Missing information".
   - Later option from the design: generate the lists from the medals table (podium slots without an athlete, medals without a mark, relay teams without legs), so each row can link to its edition.
+- **Sponsorship** (`/sponsorship`):
+  - Static copy, added on 2026-12-02. The home page's yellow "We’re looking for a sponsor" banner, between the stories and the results desk, links to it.
+  - The call, the five points of the proposal and a dark contact card with `info@athleticspodium.com` and `athleticspodium@gmail.com`; the card is sticky from 900 px.
 - **How to read the database** (`/how-to-read-the-database`, design `V2-Notes`):
   - Static copy, restructured from the CMS page `simple-notes`, which the site no longer reads.
   - It describes what the new site shows: the OG badge, notes in small type after the mark, and the Record and Notes columns.
