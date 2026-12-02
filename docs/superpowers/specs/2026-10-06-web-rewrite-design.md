@@ -707,7 +707,8 @@ Notes:
   - "I know this" opens the contact form at `#send` with the gap as the start of the message; the subject is fixed to "Missing information".
   - Later option from the design: generate the lists from the medals table (podium slots without an athlete, medals without a mark, relay teams without legs), so each row can link to its edition.
 - **Sponsorship** (`/sponsorship`):
-  - Static copy, added on 2026-12-02. The home page's yellow "We’re looking for a sponsor" banner, between the stories and the results desk, links to it.
+  - Static copy, added on 2026-12-02. The home page's "We’re looking for a sponsor" banner, between the stories and the results desk, links to it.
+  - The banner keeps its size and puts the words on a slanted yellow label over a drawn running track (inline SVG in `SponsorBanner`). The track is anchored to the right, so lane 1 lies under the arrow; the lane numbers count down to it from 900 px and are hidden below, where the label covers them.
   - The call, the five points of the proposal and a dark contact card with `info@athleticspodium.com` and `athleticspodium@gmail.com`; the card is sticky from 900 px.
 - **How to read the database** (`/how-to-read-the-database`, design `V2-Notes`):
   - Static copy, restructured from the CMS page `simple-notes`, which the site no longer reads.
