@@ -24,6 +24,7 @@ export const PAGES = {
 	about: '/about',
 	databaseNotes: '/how-to-read-the-database',
 	missingInformation: '/missing-information',
+	sponsorship: '/sponsorship',
 	onThisDay: '/on-this-day'
 } as const;
 

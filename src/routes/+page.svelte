@@ -7,6 +7,7 @@
 	import OnThisDay from '#lib/components/home/OnThisDay.svelte';
 	import Portraits from '#lib/components/home/Portraits.svelte';
 	import ResultsDesk from '#lib/components/home/ResultsDesk.svelte';
+	import SponsorBanner from '#lib/components/home/SponsorBanner.svelte';
 	import UpcomingTimeline from '#lib/components/home/UpcomingTimeline.svelte';
 	import JsonLd from '#lib/components/seo/JsonLd.svelte';
 	import SeoHead from '#lib/components/seo/SeoHead.svelte';
@@ -38,6 +39,7 @@
 
 <Dateline today={data.today} year={data.year} stats={data.stats} />
 <FrontStories lead={data.lead} latest={data.latest} />
+<SponsorBanner />
 {#if data.desk.length}<ResultsDesk entries={data.desk} />{/if}
 {#if data.upcoming.length}
 	<UpcomingTimeline

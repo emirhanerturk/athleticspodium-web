@@ -26,6 +26,18 @@ test('gives info@athleticspodium.com as the contact address', async ({ page }) =
 	}
 });
 
+test('gives both addresses for sponsorship enquiries', async ({ page }) => {
+	const response = await page.goto('/sponsorship');
+
+	expect(response?.status()).toBe(200);
+	for (const email of ['info@athleticspodium.com', 'athleticspodium@gmail.com']) {
+		await expect(page.getByRole('link', { name: email })).toHaveAttribute(
+			'href',
+			`mailto:${email}`
+		);
+	}
+});
+
 test('moves the simple notes address to the database notes page', async ({ request }) => {
 	const response = await request.get('/simple-notes', { maxRedirects: 0 });
 
